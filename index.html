@@ -1,0 +1,1232 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Santhosh Kumar S | Software Developer & AI/ML Engineer</title>
+  <meta name="description" content="Portfolio of Santhosh Kumar S — Aspiring Software Developer pivoting from Electronics Engineering into Full-Stack, AI/ML, and High-Performance Systems. Creator of EventLens AI.">
+  <meta name="keywords" content="Santhosh Kumar S, Software Developer, Full Stack, AI/ML, PyTorch, FastAPI, Next.js, FaceNet, Coimbatore, Portfolio">
+  <meta name="author" content="Santhosh Kumar S">
+
+  <!-- Open Graph Meta -->
+  <meta property="og:title" content="Santhosh Kumar S | Portfolio">
+  <meta property="og:description" content="Full-Stack & AI/ML Developer. Explore EventLens AI, SGPA Calculator, research publications, and hardware-to-software engineering track record.">
+  <meta property="og:type" content="website">
+
+  <!-- Favicon SVG -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='25' fill='%23090514'/><path d='M30 65 L45 35 L55 35 L70 65 M38 56 L62 56' stroke='%23a855f7' stroke-width='8' stroke-linecap='round' stroke-linejoin='round' fill='none'/><circle cx='50' cy='25' r='6' fill='%23c084fc'/></svg>">
+
+  <!-- Google Fonts: Syne, Plus Jakarta Sans, JetBrains Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Syne:wght@600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="theme-purple-dark">
+  <!-- Interactive Canvas Background -->
+  <canvas id="ambient-canvas" class="ambient-canvas" aria-hidden="true"></canvas>
+
+  <!-- Ambient Light Orbs -->
+  <div class="ambient-glow glow-top" aria-hidden="true"></div>
+  <div class="ambient-glow glow-center" aria-hidden="true"></div>
+  <div class="ambient-glow glow-bottom" aria-hidden="true"></div>
+
+  <!-- Header / Navigation -->
+  <header class="site-header" id="header">
+    <div class="nav-container">
+      <a href="#hero" class="brand-logo" aria-label="Santhosh Kumar S Homepage">
+        <span class="logo-symbol">&lt;SK/&gt;</span>
+        <span class="logo-name">Santhosh<span class="text-gradient">.dev</span></span>
+      </a>
+
+      <!-- Desktop Nav -->
+      <nav class="desktop-nav" aria-label="Main Navigation">
+        <ul class="nav-links">
+          <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="#skills" class="nav-link">Skills</a></li>
+          <li><a href="#projects" class="nav-link">Projects</a></li>
+          <li><a href="#experience" class="nav-link">Experience</a></li>
+          <li><a href="#achievements" class="nav-link">Honors</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+
+      <!-- Nav CTA & Actions -->
+      <div class="nav-actions">
+        <button id="resume-open-btn" class="btn btn-outline-glow btn-sm" aria-label="View Resume Modal">
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line><polyline points="10 9 9 9 8 9"></polyline></svg>
+          <span>Resume</span>
+        </button>
+        <a href="#contact" class="btn btn-primary btn-sm">
+          <span>Let's Connect</span>
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="7" y1="17" x2="17" y2="7"></line><polyline points="7 7 17 7 17 17"></polyline></svg>
+        </a>
+
+        <!-- Mobile Menu Toggle Button -->
+        <button id="mobile-menu-btn" class="mobile-toggle-btn" aria-label="Toggle navigation menu" aria-expanded="false">
+          <span class="bar"></span>
+          <span class="bar"></span>
+          <span class="bar"></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div id="mobile-nav-drawer" class="mobile-drawer" aria-hidden="true">
+      <ul class="mobile-links">
+        <li><a href="#about" class="mobile-link">About</a></li>
+        <li><a href="#skills" class="mobile-link">Skills</a></li>
+        <li><a href="#projects" class="mobile-link">Projects</a></li>
+        <li><a href="#experience" class="mobile-link">Experience</a></li>
+        <li><a href="#achievements" class="mobile-link">Honors & Certs</a></li>
+        <li><a href="#contact" class="mobile-link">Contact</a></li>
+      </ul>
+      <div class="mobile-drawer-footer">
+        <button id="mobile-resume-btn" class="btn btn-outline-glow btn-block">View Full Resume</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- HERO SECTION -->
+    <section class="section hero-section" id="hero">
+      <div class="container hero-container">
+        <div class="hero-content">
+          <!-- Availability Badge -->
+          <div class="status-badge-wrapper">
+            <div class="status-badge">
+              <span class="status-dot"></span>
+              <span>Available for Software Engineering Roles</span>
+            </div>
+            <span class="badge-tag">VLSI &rarr; Full-Stack &amp; AI</span>
+          </div>
+
+          <h1 class="hero-title">
+            Hi, I'm <span class="text-gradient">Santhosh Kumar S</span><br>
+            Building Scalable Web Apps &amp; <span class="highlight-purple">AI Systems</span>.
+          </h1>
+
+          <div class="hero-roles">
+            <span class="roles-prefix">&gt; specializing in:</span>
+            <span id="role-cycler" class="role-text text-gradient">AI/ML Face Recognition</span>
+          </div>
+
+          <p class="hero-description">
+            Electronics Engineering (VLSI Design) scholar pivoting purposefully into software engineering.
+            Creator of <strong>EventLens AI</strong>, a 512-D face-embedding discovery platform, plus live deployed student portals.
+            Equipped with 3 internships, 1 international conference presentation, and solid foundations in <strong>Java, Python, C/C++, and DSA</strong>.
+          </p>
+
+          <div class="hero-cta-group">
+            <a href="#projects" class="btn btn-primary btn-lg">
+              <span>Explore My Work</span>
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+            </a>
+            <button id="hero-resume-trigger" class="btn btn-secondary-glow btn-lg">
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" y1="15" x2="12" y2="3"></line></svg>
+              <span>Resume &amp; CV</span>
+            </button>
+            <a href="https://github.com/Santhosh-555-i" target="_blank" rel="noopener noreferrer" class="btn-icon-round" aria-label="GitHub Profile">
+              <svg class="icon" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
+            </a>
+            <a href="https://linkedin.com/in/santhosh-kumar-a76796304" target="_blank" rel="noopener noreferrer" class="btn-icon-round" aria-label="LinkedIn Profile">
+              <svg class="icon" viewBox="0 0 24 24" fill="currentColor"><path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/></svg>
+            </a>
+          </div>
+
+          <!-- Quick Metrics Bar -->
+          <div class="hero-stats-grid">
+            <div class="stat-card">
+              <span class="stat-num text-gradient">8.36</span>
+              <span class="stat-label">B.E. CGPA (up to Sem IV)</span>
+            </div>
+            <div class="stat-card">
+              <span class="stat-num text-gradient">512-D</span>
+              <span class="stat-label">Vector FaceNet Pipeline</span>
+            </div>
+            <div class="stat-card">
+              <span class="stat-num text-gradient">3+</span>
+              <span class="stat-label">Internships &amp; Training</span>
+            </div>
+            <div class="stat-card">
+              <span class="stat-num text-gradient">2nd</span>
+              <span class="stat-label">Rank "Cognicode" 2K26</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Hero Visual: Interactive Card with Avatar & Terminal Preview -->
+        <div class="hero-visual">
+          <div class="hero-visual-card">
+            <div class="card-ambient-glow"></div>
+            
+            <div class="avatar-frame">
+              <img src="assets/avatar.jpg" alt="Santhosh Kumar S Portrait" class="avatar-img" width="380" height="380" loading="eager">
+              <div class="avatar-badge">
+                <span class="pulse-indicator"></span>
+                <span>FastAPI + PyTorch + React</span>
+              </div>
+            </div>
+
+            <!-- Mini Live Floating Terminal Widget -->
+            <div class="hero-terminal">
+              <div class="terminal-header">
+                <div class="terminal-dots">
+                  <span class="dot dot-red"></span>
+                  <span class="dot dot-yellow"></span>
+                  <span class="dot dot-green"></span>
+                </div>
+                <span class="terminal-title">santhosh@devbox: ~/pipeline</span>
+              </div>
+              <div class="terminal-body font-mono">
+                <p class="term-line"><span class="term-prompt">$</span> python run_embeddings.py --model facenet</p>
+                <p class="term-line term-dim">&gt; InceptionResnetV1 (VGGFace2) loaded</p>
+                <p class="term-line term-dim">&gt; Extracting 512-D vector... [DONE]</p>
+                <p class="term-line term-highlight">&gt; Cosine similarity: 0.9842 (MATCH FOUND)</p>
+                <p class="term-line term-success">&gt; Concurrent threads: 8 (ThreadPoolExecutor)</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT SECTION -->
+    <section class="section about-section" id="about">
+      <div class="container">
+        <div class="section-header text-center">
+          <span class="section-tag">ENGINEERING PROFILE</span>
+          <h2 class="section-title">The Hardware Rigor Meets <span class="text-gradient">Software Agility</span></h2>
+          <p class="section-subtitle">Electronics Engineering student pivoting into high-performance software and AI systems.</p>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-card glass-panel">
+            <div class="about-icon-badge">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path><circle cx="12" cy="7" r="4"></circle></svg>
+            </div>
+            <h3 class="card-title">Who I Am</h3>
+            <p class="card-text">
+              I am an Electronics Engineering student at <strong>Sri Shakthi Institute of Engineering and Technology (Autonomous), Coimbatore</strong>, with a strong <strong>8.36 CGPA</strong>.
+              While trained in custom IC design and FPGA hardware, my passion drives me towards <strong>full-stack development, distributed backend architectures, and practical machine learning</strong>.
+            </p>
+            <div class="about-meta-list">
+              <div class="meta-item">
+                <span class="meta-label">Location:</span>
+                <span class="meta-val">Coimbatore, Tamil Nadu, India</span>
+              </div>
+              <div class="meta-item">
+                <span class="meta-label">Education:</span>
+                <span class="meta-val">B.E. Electronics Engineering (VLSI Design)</span>
+              </div>
+              <div class="meta-item">
+                <span class="meta-label">College Reg No:</span>
+                <span class="meta-val font-mono">714024169037</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="about-card glass-panel">
+            <div class="about-icon-badge">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="12 2 2 7 12 12 22 7 12 2"></polygon><polyline points="2 17 12 22 22 17"></polyline><polyline points="2 12 12 17 22 12"></polyline></svg>
+            </div>
+            <h3 class="card-title">What I Build</h3>
+            <p class="card-text">
+              I build production-oriented software that solves real user pain points.
+              From <strong>EventLens AI</strong> (processing large photo archives via cosine embeddings and concurrent pipelines) to a live <strong>SGPA/CGPA Web App</strong> with secure student authentication, I bridge clean user experience with robust backend logic.
+            </p>
+            <ul class="about-highlights font-sans">
+              <li>&check; Full-Stack React / Next.js with FastAPI &amp; REST APIs</li>
+              <li>&check; AI/ML Facial Vector Extraction &amp; Clustering</li>
+              <li>&check; Concurrent ThreadPool pipelines &amp; Cloud Deployments</li>
+              <li>&check; Research Paper Presenter at ICIES 2025 Conference</li>
+            </ul>
+          </div>
+
+          <div class="about-card glass-panel">
+            <div class="about-icon-badge">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="16 18 22 12 16 6"></polyline><polyline points="8 6 2 12 8 18"></polyline></svg>
+            </div>
+            <h3 class="card-title">Core Principles</h3>
+            <p class="card-text">
+              Engineering with discipline: clean code, test-driven logic, privacy-first data handling (biometric vector erasure, ephemeral memory processing), and deep curiosity.
+            </p>
+            <div class="core-badges">
+              <span class="pill-badge">Data Structures &amp; Algos</span>
+              <span class="pill-badge">DBMS Fundamentals</span>
+              <span class="pill-badge">System Architecture</span>
+              <span class="pill-badge">Biometric Privacy</span>
+              <span class="pill-badge">Hardware Efficiency</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SKILLS SECTION -->
+    <section class="section skills-section" id="skills">
+      <div class="container">
+        <div class="section-header text-center">
+          <span class="section-tag">TECHNICAL CAPABILITIES</span>
+          <h2 class="section-title">Skills &amp; <span class="text-gradient">Tech Stack</span></h2>
+          <p class="section-subtitle">Spanning modern full-stack web, machine learning, systems programming, and hardware engineering.</p>
+        </div>
+
+        <!-- Filter Controls -->
+        <div class="filter-controls" role="tablist" aria-label="Skill Categories">
+          <button class="filter-btn active" data-filter="all" role="tab" aria-selected="true">All Domains</button>
+          <button class="filter-btn" data-filter="prog" role="tab" aria-selected="false">Languages &amp; DSA</button>
+          <button class="filter-btn" data-filter="web" role="tab" aria-selected="false">Web &amp; Full-Stack</button>
+          <button class="filter-btn" data-filter="ai" role="tab" aria-selected="false">AI / ML &amp; Vision</button>
+          <button class="filter-btn" data-filter="tools" role="tab" aria-selected="false">Tools &amp; Cloud</button>
+          <button class="filter-btn" data-filter="hardware" role="tab" aria-selected="false">VLSI &amp; Hardware</button>
+        </div>
+
+        <!-- Skills Grid -->
+        <div class="skills-grid" id="skills-grid">
+          <!-- Programming & Core -->
+          <div class="skill-category-card glass-panel" data-category="prog">
+            <div class="category-header">
+              <div class="cat-icon-wrap">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="16 18 22 12 16 6"></polyline><polyline points="8 6 2 12 8 18"></polyline></svg>
+              </div>
+              <h3 class="cat-title">Programming &amp; Fundamentals</h3>
+            </div>
+            <div class="skills-tag-list">
+              <div class="skill-item">
+                <div class="skill-info">
+                  <span class="skill-name">Java</span>
+                  <span class="skill-level">OOP &amp; Paradigms</span>
+                </div>
+                <div class="skill-bar"><div class="skill-bar-fill" style="width: 88%"></div></div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-info">
+                  <span class="skill-name">Python</span>
+                  <span class="skill-level">FastAPI, PyTorch, Scripts</span>
+                </div>
+                <div class="skill-bar"><div class="skill-bar-fill" style="width: 90%"></div></div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-info">
+                  <span class="skill-name">C / C++</span>
+                  <span class="skill-level">Memory &amp; Systems</span>
+                </div>
+                <div class="skill-bar"><div class="skill-bar-fill" style="width: 82%"></div></div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-info">
+                  <span class="skill-name">Data Structures &amp; Algorithms</span>
+                  <span class="skill-level">Core Problem Solving</span>
+                </div>
+                <div class="skill-bar"><div class="skill-bar-fill" style="width: 84%"></div></div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-info">
+                  <span class="skill-name">DBMS Fundamentals</span>
+                  <span class="skill-level">SQL, Relational Modeling</span>
+                </div>
+                <div class="skill-bar"><div class="skill-bar-fill" style="width: 80%"></div></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Web & Backend -->
+          <div class="skill-category-card glass-panel" data-category="web">
+            <div class="category-header">
+              <div class="cat-icon-wrap">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect><line x1="8" y1="21" x2="16" y2="21"></line><line x1="12" y1="17" x2="12" y2="21"></line></svg>
+              </div>
+              <h3 class="cat-title">Web &amp; Backend Engineering</h3>
+            </div>
+            <div class="skills-tag-list">
+              <div class="skill-item">
+                <div class="skill-info">
+                  <span class="skill-name">Next.js &amp; React</span>
+                  <span class="skill-level">SPA, SSR, Component Design</span>
+                </div>
+                <div class="skill-bar"><div class="skill-bar-fill" style="width: 88%"></div></div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-info">
+                  <span class="skill-name">FastAPI</span>
+                  <span class="skill-level">High-Perf Asynchronous APIs</span>
+                </div>
+                <div class="skill-bar"><div class="skill-bar-fill" style="width: 92%"></div></div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-info">
+                  <span class="skill-name">RESTful APIs</span>
+                  <span class="skill-level">Contract Design, Endpoints</span>
+                </div>
+                <div class="skill-bar"><div class="skill-bar-fill" style="width: 90%"></div></div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-info">
+                  <span class="skill-name">Supabase</span>
+                  <span class="skill-level">PostgreSQL &amp; Cloud Storage</span>
+                </div>
+                <div class="skill-bar"><div class="skill-bar-fill" style="width: 85%"></div></div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-info">
+                  <span class="skill-name">Authentication &amp; Security</span>
+                  <span class="skill-level">Passcode &amp; Register Auth</span>
+                </div>
+                <div class="skill-bar"><div class="skill-bar-fill" style="width: 86%"></div></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- AI & ML -->
+          <div class="skill-category-card glass-panel" data-category="ai">
+            <div class="category-header">
+              <div class="cat-icon-wrap">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="3"></circle><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1 0 2.83 2 2 0 0 1-2.83 0l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-2 2 2 2 0 0 1-2-2v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83 0 2 2 0 0 1 0-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1-2-2 2 2 0 0 1 2-2h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 0-2.83 2 2 0 0 1 2.83 0l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 2-2 2 2 0 0 1 2 2v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 0 2 2 0 0 1 0 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 2 2 2 2 0 0 1-2 2h-.09a1.65 1.65 0 0 0-1.51 1z"></path></svg>
+              </div>
+              <h3 class="cat-title">AI / Machine Learning</h3>
+            </div>
+            <div class="skills-tag-list">
+              <div class="skill-item">
+                <div class="skill-info">
+                  <span class="skill-name">PyTorch</span>
+                  <span class="skill-level">Deep Learning &amp; Tensor Ops</span>
+                </div>
+                <div class="skill-bar"><div class="skill-bar-fill" style="width: 86%"></div></div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-info">
+                  <span class="skill-name">FaceNet (InceptionResnetV1)</span>
+                  <span class="skill-level">512-D Embeddings / VGGFace2</span>
+                </div>
+                <div class="skill-bar"><div class="skill-bar-fill" style="width: 90%"></div></div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-info">
+                  <span class="skill-name">OpenCV</span>
+                  <span class="skill-level">Image Preprocessing &amp; Detection</span>
+                </div>
+                <div class="skill-bar"><div class="skill-bar-fill" style="width: 85%"></div></div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-info">
+                  <span class="skill-name">Cosine-Similarity Matching</span>
+                  <span class="skill-level">Vector Clustering &amp; Merging</span>
+                </div>
+                <div class="skill-bar"><div class="skill-bar-fill" style="width: 92%"></div></div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-info">
+                  <span class="skill-name">Chatbot NLP &amp; Public Health</span>
+                  <span class="skill-level">Presented at ICIES 2025</span>
+                </div>
+                <div class="skill-bar"><div class="skill-bar-fill" style="width: 84%"></div></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Tools & Deployment -->
+          <div class="skill-category-card glass-panel" data-category="tools">
+            <div class="category-header">
+              <div class="cat-icon-wrap">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"></path></svg>
+              </div>
+              <h3 class="cat-title">Tools, Concurrency &amp; Cloud</h3>
+            </div>
+            <div class="skills-tag-list">
+              <div class="skill-item">
+                <div class="skill-info">
+                  <span class="skill-name">Git &amp; GitHub</span>
+                  <span class="skill-level">Version Control &amp; Collab</span>
+                </div>
+                <div class="skill-bar"><div class="skill-bar-fill" style="width: 92%"></div></div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-info">
+                  <span class="skill-name">Docker</span>
+                  <span class="skill-level">Containerization &amp; Env Sync</span>
+                </div>
+                <div class="skill-bar"><div class="skill-bar-fill" style="width: 80%"></div></div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-info">
+                  <span class="skill-name">Vercel &amp; Render / Railway</span>
+                  <span class="skill-level">Production Deployment</span>
+                </div>
+                <div class="skill-bar"><div class="skill-bar-fill" style="width: 88%"></div></div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-info">
+                  <span class="skill-name">ThreadPoolExecutor Pipelines</span>
+                  <span class="skill-level">Concurrent Async Ingestion</span>
+                </div>
+                <div class="skill-bar"><div class="skill-bar-fill" style="width: 87%"></div></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Hardware & VLSI -->
+          <div class="skill-category-card glass-panel" data-category="hardware">
+            <div class="category-header">
+              <div class="cat-icon-wrap">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="4" y="4" width="16" height="16" rx="2" ry="2"></rect><rect x="9" y="9" width="6" height="6"></rect><line x1="9" y1="1" x2="9" y2="4"></line><line x1="15" y1="1" x2="15" y2="4"></line><line x1="9" y1="20" x2="9" y2="23"></line><line x1="15" y1="20" x2="15" y2="23"></line><line x1="20" y1="9" x2="23" y2="9"></line><line x1="20" y1="14" x2="23" y2="14"></line><line x1="1" y1="9" x2="4" y2="9"></line><line x1="1" y1="14" x2="4" y2="14"></line></svg>
+              </div>
+              <h3 class="cat-title">VLSI &amp; Hardware (Foundation)</h3>
+            </div>
+            <div class="skills-tag-list">
+              <div class="skill-item">
+                <div class="skill-info">
+                  <span class="skill-name">Custom IC Design &amp; Cadence EDA</span>
+                  <span class="skill-level">Entuple Technologies Cert</span>
+                </div>
+                <div class="skill-bar"><div class="skill-bar-fill" style="width: 82%"></div></div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-info">
+                  <span class="skill-name">VLSI Layout Design</span>
+                  <span class="skill-level">Chip Crafts Internship</span>
+                </div>
+                <div class="skill-bar"><div class="skill-bar-fill" style="width: 84%"></div></div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-info">
+                  <span class="skill-name">Altera (Intel) FPGAs</span>
+                  <span class="skill-level">Digital Hardware Design</span>
+                </div>
+                <div class="skill-bar"><div class="skill-bar-fill" style="width: 80%"></div></div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-info">
+                  <span class="skill-name">Embedded Systems</span>
+                  <span class="skill-level">Manfree Tech Internship</span>
+                </div>
+                <div class="skill-bar"><div class="skill-bar-fill" style="width: 85%"></div></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FEATURED PROJECTS SECTION -->
+    <section class="section projects-section" id="projects">
+      <div class="container">
+        <div class="section-header text-center">
+          <span class="section-tag">SHIPPED PROJECTS</span>
+          <h2 class="section-title">Featured <span class="text-gradient">Innovations</span></h2>
+          <p class="section-subtitle">Real-world applications engineered for scale, privacy, and seamless user interaction.</p>
+        </div>
+
+        <!-- Project 1: EventLens AI (Hero Spotlight Project) -->
+        <article class="featured-project-card glass-panel">
+          <div class="project-spotlight-grid">
+            <div class="project-visual-side">
+              <div class="project-img-container">
+                <img src="assets/eventlens.jpg" alt="EventLens AI Dashboard and 512-D Face Vector Visualization" class="project-main-img" loading="lazy">
+                <div class="project-badge-overlay">
+                  <span class="badge-accent">Flagship AI/ML Project</span>
+                  <span class="badge-status">Deployed &amp; Open Source</span>
+                </div>
+              </div>
+
+              <!-- Live Interactive Cosine Match Tester Simulation -->
+              <div class="interactive-simulator-widget">
+                <div class="widget-title-bar">
+                  <span class="widget-icon">&bull;</span>
+                  <span>Interactive Pipeline Demo: Cosine Similarity Matching</span>
+                </div>
+                <div class="sim-content">
+                  <div class="sim-inputs">
+                    <button id="sim-trigger-btn" class="btn btn-sm btn-primary">Run Test Selfie Vector Match</button>
+                    <span id="sim-status" class="sim-status-text font-mono">Status: Idle</span>
+                  </div>
+                  <div class="sim-metric-display">
+                    <div class="metric-box">
+                      <span class="m-label">Vector Dim:</span>
+                      <span class="m-val font-mono">512-D</span>
+                    </div>
+                    <div class="metric-box">
+                      <span class="m-label">Similarity:</span>
+                      <span id="sim-score" class="m-val font-mono text-gradient">--</span>
+                    </div>
+                    <div class="metric-box">
+                      <span class="m-label">Match:</span>
+                      <span id="sim-match" class="m-val font-mono">--</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="project-info-side">
+              <div class="project-eyebrow">
+                <span class="tech-badge">Next.js</span>
+                <span class="tech-badge">FastAPI</span>
+                <span class="tech-badge">PyTorch</span>
+                <span class="tech-badge">FaceNet</span>
+                <span class="tech-badge">Supabase</span>
+                <span class="tech-badge">Docker</span>
+              </div>
+
+              <h3 class="project-heading">EventLens AI &mdash; Selfie-Based Event Photo Finder</h3>
+              
+              <p class="project-summary">
+                An AI-powered event photo discovery platform that identifies and retrieves a user's photos from massive galleries containing thousands of event photos using just a single selfie.
+              </p>
+
+              <div class="project-bullets">
+                <div class="bullet-item">
+                  <span class="bullet-icon">&rsaquo;</span>
+                  <p><strong>512-D Vector Embeddings:</strong> Implemented FaceNet (InceptionResnetV1) with VGGFace2 to compute high-accuracy facial embeddings and execute identity matching via Cosine Similarity.</p>
+                </div>
+                <div class="bullet-item">
+                  <span class="bullet-icon">&rsaquo;</span>
+                  <p><strong>Automated Face Clustering:</strong> Built an automated face-clustering pipeline to discover unique attendees, with support for merging and splitting clusters dynamically.</p>
+                </div>
+                <div class="bullet-item">
+                  <span class="bullet-icon">&rsaquo;</span>
+                  <p><strong>Concurrent Google Drive Ingestion:</strong> Built a <code>ThreadPoolExecutor</code>-based pipeline to efficiently stream, batch, and process high-resolution photography collections.</p>
+                </div>
+                <div class="bullet-item">
+                  <span class="bullet-icon">&rsaquo;</span>
+                  <p><strong>Enterprise Privacy Safeguards:</strong> In-memory selfie processing, biometric-vector erasure upon query completion, passcode-protected galleries, audit logging, and time-limited download links.</p>
+                </div>
+                <div class="bullet-item">
+                  <span class="bullet-icon">&rsaquo;</span>
+                  <p><strong>Multi-Cloud Deployment:</strong> Frontend on Vercel, REST API backend containerized with Docker on Render/Railway, and database on Supabase.</p>
+                </div>
+              </div>
+
+              <div class="project-actions">
+                <a href="https://github.com/Santhosh-555-i/final" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+                  <svg class="icon" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
+                  <span>View Repository &amp; Code</span>
+                </a>
+                <span class="project-link-hint">github.com/Santhosh-555-i/final</span>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- Secondary Projects Grid: SGPA Web App & Health Buddy Chatbot -->
+        <div class="projects-secondary-grid">
+          <!-- Project 2: SGPA Calculator -->
+          <article class="secondary-project-card glass-panel">
+            <div class="card-img-wrap">
+              <img src="assets/sgpa.jpg" alt="SGPA / CGPA Calculator Web App Interface" class="sec-img" loading="lazy">
+              <span class="badge-card-top">Major Academic Web App</span>
+            </div>
+
+            <div class="sec-card-body">
+              <div class="tech-pills">
+                <span class="pill">React</span>
+                <span class="pill">JavaScript</span>
+                <span class="pill">Auth &amp; Login</span>
+                <span class="pill">Live Deployed</span>
+              </div>
+
+              <h3 class="sec-title">SGPA / CGPA Calculator Web App</h3>
+              <p class="sec-desc">
+                A live student-facing application built to calculate SGPA and CGPA with secure student login via college register number and password, enabling students to track saved semester academic records.
+              </p>
+
+              <ul class="sec-list">
+                <li>&bull; Fully developed and deployed the frontend live for active college students.</li>
+                <li>&bull; Scaling into a full academic portal to map internal assessment marks against the 30-mark internal component of final exam allocation.</li>
+              </ul>
+
+              <!-- Interactive Mini SGPA Simulator Widget -->
+              <div class="mini-calc-widget">
+                <div class="calc-header">
+                  <span class="font-mono">Try Mini SGPA Calculator:</span>
+                </div>
+                <div class="calc-row">
+                  <select id="calc-grade-1" class="calc-select" aria-label="Course 1 Grade">
+                    <option value="10">Sub 1: O (10 pts, 4 cr)</option>
+                    <option value="9">Sub 1: A+ (9 pts, 4 cr)</option>
+                    <option value="8">Sub 1: A (8 pts, 4 cr)</option>
+                    <option value="7">Sub 1: B+ (7 pts, 4 cr)</option>
+                  </select>
+                  <select id="calc-grade-2" class="calc-select" aria-label="Course 2 Grade">
+                    <option value="9">Sub 2: A+ (9 pts, 3 cr)</option>
+                    <option value="10">Sub 2: O (10 pts, 3 cr)</option>
+                    <option value="8">Sub 2: A (8 pts, 3 cr)</option>
+                    <option value="7">Sub 2: B+ (7 pts, 3 cr)</option>
+                  </select>
+                </div>
+                <div class="calc-result-row">
+                  <button id="calc-btn" class="btn btn-sm btn-outline-glow">Calculate SGPA</button>
+                  <span class="calc-display font-mono">Calculated SGPA: <strong id="calc-score" class="text-gradient">9.57</strong></span>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 3: Health Buddy AI Chatbot -->
+          <article class="secondary-project-card glass-panel">
+            <div class="card-img-wrap">
+              <img src="assets/healthbuddy.jpg" alt="Health Buddy AI Healthcare Chatbot Interface" class="sec-img" loading="lazy">
+              <span class="badge-card-top badge-gold">Presented at ICIES 2025</span>
+            </div>
+
+            <div class="sec-card-body">
+              <div class="tech-pills">
+                <span class="pill">AI &amp; NLP</span>
+                <span class="pill">Healthcare Chatbot</span>
+                <span class="pill">Conference Paper</span>
+                <span class="pill">Innovation</span>
+              </div>
+
+              <h3 class="sec-title">Health Buddy &mdash; AI Public Health Chatbot</h3>
+              <p class="sec-desc">
+                Co-authored and orally presented a research paper on an intelligent conversational AI agent created for public health triage and disease awareness in India.
+              </p>
+
+              <ul class="sec-list">
+                <li>&bull; Orally presented at <strong>ICIES 2025</strong> (Little Flower College, Kerala &amp; Global Conference Hub, Coimbatore).</li>
+                <li>&bull; Formulated triage flows and awareness queries tailored to regional healthcare accessibility hurdles.</li>
+              </ul>
+
+              <!-- Research Highlight Card -->
+              <div class="research-pill-card">
+                <div class="res-tag">
+                  <svg class="icon-inline" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path></svg>
+                  <span>International Conference Publication</span>
+                </div>
+                <p class="res-citation font-mono">
+                  ICIES 2025 &bull; Oral Presentation &bull; Sep 2025
+                </p>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- EXPERIENCE & INTERNSHIPS TIMELINE -->
+    <section class="section experience-section" id="experience">
+      <div class="container">
+        <div class="section-header text-center">
+          <span class="section-tag">PRACTICAL EXPERIENCE</span>
+          <h2 class="section-title">Internships &amp; <span class="text-gradient">Industrial Training</span></h2>
+          <p class="section-subtitle">Real-world experience across hardware development, embedded engineering, and software paradigms.</p>
+        </div>
+
+        <div class="timeline-container">
+          <div class="timeline-track" aria-hidden="true"></div>
+
+          <!-- Timeline Item 1 -->
+          <div class="timeline-item">
+            <div class="timeline-dot">
+              <span class="dot-inner"></span>
+            </div>
+            <div class="timeline-card glass-panel">
+              <div class="timeline-header">
+                <div>
+                  <span class="timeline-role">Embedded Systems Intern</span>
+                  <h3 class="timeline-company">Manfree Technologies, Coimbatore</h3>
+                </div>
+                <div class="timeline-date-badge font-mono">
+                  <span>Oct 13–17, 2025</span>
+                  <span class="date-sep">&amp;</span>
+                  <span>Jan 19–24, 2026</span>
+                </div>
+              </div>
+              <p class="timeline-desc">
+                Worked on end-to-end product requirement analysis, embedded programming in C, and hardware circuit verification across two rigorous internship cycles.
+              </p>
+              <div class="timeline-tags">
+                <span class="pill">Embedded C</span>
+                <span class="pill">Hardware Design</span>
+                <span class="pill">Requirements Analysis</span>
+                <span class="pill">Two Internship Cycles</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Timeline Item 2 -->
+          <div class="timeline-item">
+            <div class="timeline-dot">
+              <span class="dot-inner"></span>
+            </div>
+            <div class="timeline-card glass-panel">
+              <div class="timeline-header">
+                <div>
+                  <span class="timeline-role">VLSI Layout Design Intern</span>
+                  <h3 class="timeline-company">Chip Crafts, Coimbatore</h3>
+                </div>
+                <div class="timeline-date-badge font-mono">
+                  <span>Sep 3–10, 2025</span>
+                </div>
+              </div>
+              <p class="timeline-desc">
+                Completed a structured internship on VLSI layout design fundamentals, physical verification rules, standard cell design, and layout optimization tools.
+              </p>
+              <div class="timeline-tags">
+                <span class="pill">VLSI Layout</span>
+                <span class="pill">EDA Tooling</span>
+                <span class="pill">Physical Verification</span>
+                <span class="pill">Semiconductors</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Timeline Item 3 -->
+          <div class="timeline-item">
+            <div class="timeline-dot">
+              <span class="dot-inner"></span>
+            </div>
+            <div class="timeline-card glass-panel">
+              <div class="timeline-header">
+                <div>
+                  <span class="timeline-role">Industrial Training &mdash; Programming Paradigms (Java)</span>
+                  <h3 class="timeline-company">Career Ladder, Sundarapuram, Coimbatore</h3>
+                </div>
+                <div class="timeline-date-badge font-mono">
+                  <span>Sep 11–16, 2025</span>
+                </div>
+              </div>
+              <p class="timeline-desc">
+                Underwent intensive industrial training on object-oriented programming paradigms, modular software design patterns, and application engineering using Java.
+              </p>
+              <div class="timeline-tags">
+                <span class="pill">Core Java</span>
+                <span class="pill">OOP Architecture</span>
+                <span class="pill">Programming Paradigms</span>
+                <span class="pill">Sundarapuram</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Education Spotlight Card -->
+        <div class="education-card glass-panel">
+          <div class="edu-icon-wrap">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 10v6M2 10l10-5 10 5-10 5z"></path><path d="M6 12v5c3 3 9 3 12 0v-5"></path></svg>
+          </div>
+          <div class="edu-content">
+            <div class="edu-badge font-mono">Current Degree Program</div>
+            <h3 class="edu-degree">B.E. Electronics Engineering (VLSI Design Technology)</h3>
+            <p class="edu-institution">Sri Shakthi Institute of Engineering and Technology (Autonomous), Coimbatore</p>
+            <div class="edu-metrics">
+              <div class="edu-pill">
+                <span class="label">CGPA:</span>
+                <span class="val font-mono text-gradient"><strong>8.36</strong> (up to IV Semester)</span>
+              </div>
+              <div class="edu-pill">
+                <span class="label">Register No:</span>
+                <span class="val font-mono">714024169037</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ACHIEVEMENTS & CERTIFICATIONS BENTO -->
+    <section class="section achievements-section" id="achievements">
+      <div class="container">
+        <div class="section-header text-center">
+          <span class="section-tag">CREDENTIALS &amp; RECOGNITION</span>
+          <h2 class="section-title">Certifications &amp; <span class="text-gradient">Hackathon Honors</span></h2>
+          <p class="section-subtitle">Verified technical milestones, awards, and industry workshops.</p>
+        </div>
+
+        <div class="bento-grid">
+          <!-- Achievement 1: 2nd place Cognicode -->
+          <div class="bento-item bento-featured glass-panel">
+            <div class="bento-icon-glow trophy-glow">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="8" r="7"></circle><polyline points="8.21 13.89 7 23 12 20 17 23 15.79 13.88"></polyline></svg>
+            </div>
+            <span class="bento-tag trophy-tag">🏆 2nd Place Winner</span>
+            <h3 class="bento-title">"Cognicode" &mdash; NEXUS 2K26</h3>
+            <p class="bento-org">Government College of Technology (GCT), Coimbatore &bull; Mar 2026</p>
+            <p class="bento-desc">
+              Clinched 2nd place in the prestigious state-level technical coding challenge competing against hundreds of student programmers in algorithmic reasoning and rapid software logic.
+            </p>
+          </div>
+
+          <!-- Achievement 2: Oral Paper Presentation -->
+          <div class="bento-item glass-panel">
+            <div class="bento-icon-glow">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2a3 3 0 0 0-3 3v7a3 3 0 0 0 6 0V5a3 3 0 0 0-3-3z"></path><path d="M19 10v2a7 7 0 0 1-14 0v-2"></path><line x1="12" y1="19" x2="12" y2="22"></line></svg>
+            </div>
+            <span class="bento-tag">🎤 International Conference</span>
+            <h3 class="bento-title">Oral Paper Presentation &mdash; ICIES 2025</h3>
+            <p class="bento-org">Little Flower College, Kerala &amp; Global Conference Hub &bull; Sep 2025</p>
+            <p class="bento-desc">
+              Presented research paper on AI-driven public health chatbot systems to an international jury of computer scientists and academic delegates.
+            </p>
+          </div>
+
+          <!-- Achievement 3: Hackathon Participation -->
+          <div class="bento-item glass-panel">
+            <div class="bento-icon-glow">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"></polygon></svg>
+            </div>
+            <span class="bento-tag">⚡ Hackathons</span>
+            <h3 class="bento-title">Hack Nexus &amp; NeuraNexus 2K25</h3>
+            <p class="bento-org">Sri Ramakrishna College (Feb 2025) &amp; KPR IET (Oct 2025)</p>
+            <p class="bento-desc">
+              Active participant in intensive 24-hour rapid prototyping hackathons building neural systems and practical software products under tight deadlines.
+            </p>
+          </div>
+
+          <!-- Cert 1: Cadence EDA -->
+          <div class="bento-item glass-panel">
+            <div class="bento-icon-glow">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline></svg>
+            </div>
+            <span class="bento-tag">EDA Tools</span>
+            <h3 class="bento-title">Custom IC Design with Cadence</h3>
+            <p class="bento-org">Entuple Technologies (Abhiyantha) &bull; Dec 2025</p>
+            <p class="bento-desc">Hands-on industrial certification in custom IC schematic simulation, layout design, and design rule checking (DRC/LVS).</p>
+          </div>
+
+          <!-- Cert 2: HackerRank Java -->
+          <div class="bento-item glass-panel">
+            <div class="bento-icon-glow">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path><polyline points="22 4 12 14.01 9 11.01"></polyline></svg>
+            </div>
+            <span class="bento-tag">Assessment</span>
+            <h3 class="bento-title">Java (Basic) &mdash; HackerRank</h3>
+            <p class="bento-org">Certificate of Accomplishment &bull; Mar 2026</p>
+            <p class="bento-desc">Verified proficiency in core Java syntax, OOP constructs, collections, exception handling, and runtime execution.</p>
+          </div>
+
+          <!-- Cert 3: Cogtis Tech Data Science -->
+          <div class="bento-item glass-panel">
+            <div class="bento-icon-glow">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><line x1="2" y1="12" x2="22" y2="12"></line><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path></svg>
+            </div>
+            <span class="bento-tag">Multi-Lang</span>
+            <h3 class="bento-title">C, C++, Python with Data Science</h3>
+            <p class="bento-org">Cogtis Technologies (Code Galatta) &bull; Aug 2024</p>
+            <p class="bento-desc">Comprehensive training spanning foundational C/C++ memory mechanics, Core Java, and Python data science pipelines.</p>
+          </div>
+
+          <!-- Cert 4: Altera Intel FPGAs -->
+          <div class="bento-item glass-panel">
+            <div class="bento-icon-glow">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="4" y="4" width="16" height="16" rx="2" ry="2"></rect><rect x="9" y="9" width="6" height="6"></rect></svg>
+            </div>
+            <span class="bento-tag">Hardware</span>
+            <h3 class="bento-title">Digital Hardware with Intel FPGAs</h3>
+            <p class="bento-org">Chip Crafts x Dept. of EE-VDT, SIET &bull; Nov 2025</p>
+            <p class="bento-desc">Synthesis, HDL simulation, and hardware debugging on Altera (Intel) FPGA development boards.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT SECTION -->
+    <section class="section contact-section" id="contact">
+      <div class="container">
+        <div class="section-header text-center">
+          <span class="section-tag">GET IN TOUCH</span>
+          <h2 class="section-title">Let's Discuss <span class="text-gradient">Opportunities</span></h2>
+          <p class="section-subtitle">Open for Full-Stack, Backend, and AI/ML Software Engineering positions and collaborative projects.</p>
+        </div>
+
+        <div class="contact-grid">
+          <!-- Contact Info Cards -->
+          <div class="contact-info-column">
+            <div class="contact-card glass-panel">
+              <div class="contact-icon-box">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+              </div>
+              <div class="contact-details">
+                <span class="contact-type">Direct Email</span>
+                <a href="mailto:satosh2005th@gmail.com" class="contact-link font-mono">satosh2005th@gmail.com</a>
+              </div>
+              <button class="copy-btn" data-copy="satosh2005th@gmail.com" aria-label="Copy Email address">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg>
+              </button>
+            </div>
+
+            <div class="contact-card glass-panel">
+              <div class="contact-icon-box">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+              </div>
+              <div class="contact-details">
+                <span class="contact-type">Phone / Mobile</span>
+                <a href="tel:+918248358668" class="contact-link font-mono">+91 82483 58668</a>
+              </div>
+              <button class="copy-btn" data-copy="+918248358668" aria-label="Copy phone number">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg>
+              </button>
+            </div>
+
+            <div class="contact-card glass-panel">
+              <div class="contact-icon-box">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+              </div>
+              <div class="contact-details">
+                <span class="contact-type">Current Location</span>
+                <span class="contact-val">Coimbatore, Tamil Nadu, India</span>
+              </div>
+            </div>
+
+            <div class="social-channels-card glass-panel">
+              <span class="contact-type">Professional Profiles</span>
+              <div class="social-links-row">
+                <a href="https://github.com/Santhosh-555-i" target="_blank" rel="noopener noreferrer" class="social-btn">
+                  <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
+                  <span>GitHub</span>
+                </a>
+                <a href="https://linkedin.com/in/santhosh-kumar-a76796304" target="_blank" rel="noopener noreferrer" class="social-btn">
+                  <svg viewBox="0 0 24 24" fill="currentColor"><path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/></svg>
+                  <span>LinkedIn</span>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Interactive Message Form -->
+          <div class="contact-form-column">
+            <form id="contact-form" class="contact-form-card glass-panel" novalidate>
+              <h3 class="form-title">Send a Direct Message</h3>
+              <p class="form-subtitle">Have a project, job opening, or question? Send me a note.</p>
+
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="contact-name">Your Name <span class="required">*</span></label>
+                  <input type="text" id="contact-name" name="name" placeholder="e.g. Alex Johnson" required>
+                  <span class="field-error" id="name-error">Please enter your name</span>
+                </div>
+                <div class="form-group">
+                  <label for="contact-email">Your Email <span class="required">*</span></label>
+                  <input type="email" id="contact-email" name="email" placeholder="alex@company.com" required>
+                  <span class="field-error" id="email-error">Please enter a valid email</span>
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="contact-subject">Topic / Subject</label>
+                <input type="text" id="contact-subject" name="subject" placeholder="Software Engineer Role / Project Collaboration">
+              </div>
+
+              <div class="form-group">
+                <label for="contact-message">Message <span class="required">*</span></label>
+                <textarea id="contact-message" name="message" rows="4" placeholder="Hello Santhosh, I came across your EventLens AI project and would love to discuss..." required></textarea>
+                <span class="field-error" id="message-error">Please enter your message</span>
+              </div>
+
+              <button type="submit" class="btn btn-primary btn-block" id="form-submit-btn">
+                <span>Send Message</span>
+                <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="22" y1="2" x2="11" y2="13"></line><polygon points="22 2 15 22 11 13 2 9 22 2"></polygon></svg>
+              </button>
+
+              <div id="form-success-banner" class="form-success-alert" aria-hidden="true">
+                <svg class="icon-success" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                <div>
+                  <strong>Message Sent!</strong>
+                  <p>Thanks for reaching out! I'll respond directly to your email shortly.</p>
+                </div>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- RESUME MODAL -->
+  <div id="resume-modal" class="modal-overlay" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="resume-modal-title">
+    <div class="modal-card glass-panel">
+      <div class="modal-header">
+        <div class="modal-title-wrap">
+          <h2 id="resume-modal-title" class="modal-title">Curriculum Vitae &mdash; Santhosh Kumar S</h2>
+          <span class="modal-tag">Updated: 2026 Edition</span>
+        </div>
+        <div class="modal-actions">
+          <button id="resume-print-btn" class="btn btn-sm btn-outline-glow" aria-label="Print or Save as PDF">
+            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 6 2 18 2 18 9"></polyline><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"></path><rect x="6" y="14" width="12" height="8"></rect></svg>
+            <span>Print / Save PDF</span>
+          </button>
+          <button id="modal-close-btn" class="modal-close-btn" aria-label="Close modal">&times;</button>
+        </div>
+      </div>
+
+      <div class="modal-body" id="printable-resume">
+        <!-- Resume Paper Simulation -->
+        <div class="resume-sheet">
+          <header class="resume-header-block">
+            <h1 class="res-name">SANTHOSH KUMAR S</h1>
+            <p class="res-headline">Aspiring Software Developer &bull; Full-Stack &amp; AI/ML Projects &bull; B.E. Electronics Engineering (VLSI Design Technology)</p>
+            <div class="res-contact-row font-mono">
+              <span>+91 82483 58668</span>
+              <span>&bull;</span>
+              <span>satosh2005th@gmail.com</span>
+              <span>&bull;</span>
+              <span>Coimbatore, Tamil Nadu</span>
+              <span>&bull;</span>
+              <span>linkedin.com/in/santhosh-kumar-a76796304</span>
+              <span>&bull;</span>
+              <span>github.com/Santhosh-555-i</span>
+            </div>
+          </header>
+
+          <section class="res-section">
+            <h2 class="res-heading">PROFILE SUMMARY</h2>
+            <p class="res-text">
+              Electronics Engineering student pivoting into software development, with a track record of shipping full-stack and AI-powered applications &mdash; including an AI/ML face-recognition platform (Next.js, FastAPI, PyTorch) and a live student-facing web app. Strong foundation in Java, Python, C/C++, with growing depth in Data Structures &amp; Algorithms and DBMS. Complements this with 3 internships, 1 industrial training, and a research paper presented at an international conference.
+            </p>
+          </section>
+
+          <section class="res-section">
+            <h2 class="res-heading">SKILLS</h2>
+            <ul class="res-bullet-list">
+              <li><strong>Programming:</strong> Java, Python, C, C++ &mdash; Data Structures &amp; Algorithms and DBMS (fundamentals)</li>
+              <li><strong>Web &amp; Backend:</strong> Next.js, React, FastAPI, REST APIs, Supabase, authentication &amp; login systems</li>
+              <li><strong>AI / ML:</strong> PyTorch, FaceNet (InceptionResnetV1), OpenCV, facial embeddings, cosine-similarity matching, clustering pipelines</li>
+              <li><strong>Tools &amp; Deployment:</strong> Git/GitHub, Docker, Vercel, Render/Railway, ThreadPoolExecutor-based concurrent pipelines</li>
+              <li><strong>VLSI / Hardware (supporting):</strong> Custom IC Design, Cadence EDA Tools, VLSI Layout Design, FPGA (Altera/Intel), Embedded Systems</li>
+            </ul>
+          </section>
+
+          <section class="res-section">
+            <h2 class="res-heading">PROJECTS</h2>
+            
+            <div class="res-project-entry">
+              <div class="res-entry-title">
+                <strong>EventLens AI &mdash; Selfie-Based Event Photo Finder</strong>
+                <span class="res-entry-stack font-mono">Next.js, React, FastAPI, PyTorch, FaceNet, OpenCV, Supabase</span>
+              </div>
+              <div class="res-repo-link font-mono">github.com/Santhosh-555-i/final</div>
+              <ul class="res-bullet-list">
+                <li>Built an AI-powered event photo discovery platform that identifies and retrieves a user's photos from large event galleries using a single selfie.</li>
+                <li>Implemented FaceNet (InceptionResnetV1) with VGGFace2 to generate 512-dimensional facial embeddings and perform identity matching via cosine similarity.</li>
+                <li>Designed an automated face-clustering pipeline to discover and organize unique attendees, with support for merging and splitting person clusters.</li>
+                <li>Developed a Next.js + React frontend and a FastAPI backend exposing REST APIs for photo ingestion, face matching, gallery management, and secure downloads.</li>
+                <li>Integrated concurrent Google Drive image imports using a ThreadPoolExecutor-based pipeline to efficiently process large photo collections.</li>
+                <li>Built in privacy safeguards (in-memory selfie processing, biometric-vector erasure, passcode-protected events, audit logging, time-limited sharing links) and automated tests for matching and API workflows; deployed across Vercel, Render/Railway, Supabase, and Docker.</li>
+              </ul>
+            </div>
+
+            <div class="res-project-entry">
+              <div class="res-entry-title">
+                <strong>SGPA / CGPA Calculator Web App</strong>
+                <span class="res-entry-stack font-mono">Major Project &bull; Live Deployed Web App</span>
+              </div>
+              <ul class="res-bullet-list">
+                <li>Built a web application for students to calculate SGPA and CGPA, with secure login via register number and password to view saved semester history.</li>
+                <li>Fully developed and deployed the frontend live; scaling into a full portal to map internal assessment marks against the 30-mark internal component of final exam allocation.</li>
+              </ul>
+            </div>
+
+            <div class="res-project-entry">
+              <div class="res-entry-title">
+                <strong>Health Buddy &mdash; AI-Driven Public Health Chatbot</strong>
+                <span class="res-entry-stack font-mono">Research Paper / Innovation Project</span>
+              </div>
+              <ul class="res-bullet-list">
+                <li>Co-authored and orally presented a paper on an AI-driven chatbot for public health and disease awareness in India at ICIES 2025 (Little Flower College, Kerala &amp; Global Conference Hub, Coimbatore).</li>
+              </ul>
+            </div>
+          </section>
+
+          <section class="res-section">
+            <h2 class="res-heading">EDUCATION</h2>
+            <div class="res-edu-row">
+              <div>
+                <strong>B.E. Electronics Engineering (VLSI Design Technology)</strong> &bull; Sri Shakthi Institute of Engineering and Technology (Autonomous), Coimbatore
+              </div>
+              <div class="font-mono">CGPA: 8.36 (up to IV Semester) | Reg No: 714024169037</div>
+            </div>
+          </section>
+
+          <section class="res-section">
+            <h2 class="res-heading">INTERNSHIPS &amp; INDUSTRIAL TRAINING</h2>
+            <ul class="res-bullet-list">
+              <li>
+                <strong>Embedded Systems Internship</strong> &mdash; Manfree Technologies, Coimbatore (Oct 13–17, 2025 &amp; Jan 19–24, 2026)<br>
+                <span>Worked on product requirement analysis, embedded programming, and hardware design across two internship cycles.</span>
+              </li>
+              <li>
+                <strong>VLSI Layout Design Internship</strong> &mdash; Chip Crafts, Coimbatore (Sep 3–10, 2025)<br>
+                <span>Completed a structured internship on VLSI layout design fundamentals and tools.</span>
+              </li>
+              <li>
+                <strong>Industrial Training &mdash; Programming Paradigms (Java)</strong> &mdash; Career Ladder, Sundarapuram, Coimbatore (Sep 11–16, 2025)<br>
+                <span>Completed industrial training on programming paradigms using Java.</span>
+              </li>
+            </ul>
+          </section>
+
+          <section class="res-section">
+            <h2 class="res-heading">CERTIFICATIONS &amp; WORKSHOPS</h2>
+            <ul class="res-bullet-list">
+              <li><strong>Custom IC Design using Cadence EDA Tools</strong> &mdash; Entuple Technologies (Abhiyantha), Dec 2025</li>
+              <li><strong>C, C++, Python with Data Science &amp; Core Java</strong> &mdash; Cogtis Technologies (Code Galatta), Aug 2024</li>
+              <li><strong>Java (Basic)</strong> &mdash; Certificate of Accomplishment &mdash; HackerRank, Mar 2026</li>
+              <li><strong>Digital Hardware Design with Altera (Intel) FPGAs</strong> &mdash; Chip Crafts x Dept. of EE-VDT, SIET, Nov 2025</li>
+            </ul>
+          </section>
+
+          <section class="res-section">
+            <h2 class="res-heading">ACHIEVEMENTS &amp; EVENTS</h2>
+            <ul class="res-bullet-list">
+              <li><strong>2nd Place, “Cognicode”</strong> &mdash; NEXUS 2K26, Government College of Technology, Coimbatore, Mar 2026</li>
+              <li><strong>Oral Paper Presentation</strong> &mdash; ICIES 2025, International Conference, Sep 2025</li>
+              <li><strong>Participant:</strong> Hack Nexus 2025 (Sri Ramakrishna College of Arts &amp; Science, Feb 2025) and NeuraNexus 2K25 (KPR Institute of Engineering and Technology, Oct 2025)</li>
+            </ul>
+          </section>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- TOAST NOTIFICATION CONTAINER -->
+  <div id="toast" class="toast-popup" role="status" aria-live="polite">
+    <span id="toast-message">Copied to clipboard!</span>
+  </div>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="container footer-container">
+      <div class="footer-brand">
+        <a href="#hero" class="brand-logo">
+          <span class="logo-symbol">&lt;SK/&gt;</span>
+          <span class="logo-name">Santhosh Kumar S</span>
+        </a>
+        <p class="footer-tagline">
+          Crafting intelligent full-stack software with hardware-grade precision.
+        </p>
+      </div>
+
+      <div class="footer-links-group">
+        <span class="footer-header">Navigation</span>
+        <ul class="footer-nav">
+          <li><a href="#about">About</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#experience">Experience</a></li>
+          <li><a href="#achievements">Achievements</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-contact-summary">
+        <span class="footer-header">Connect</span>
+        <p class="font-mono footer-email">satosh2005th@gmail.com</p>
+        <p class="font-mono footer-phone">+91 82483 58668</p>
+        <p class="footer-location">Coimbatore, Tamil Nadu, India</p>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="container bottom-container">
+        <p>&copy; 2026 Santhosh Kumar S. All rights reserved. Designed with Purple, White &amp; Black aesthetic.</p>
+        <a href="#hero" class="back-to-top" aria-label="Back to top">
+          <span>Back to Top</span>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="18 15 12 9 6 15"></polyline></svg>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>
