@@ -1197,16 +1197,73 @@ p, .card-text, .timeline-desc, .sec-desc, .bullet-item p {
   line-height: 1;
 }
 
+.sim-content-layout {
+  display: flex;
+  align-items: center;
+  gap: 1.15rem;
+}
+
+.sim-query-face {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.35rem;
+}
+
+.sim-face-frame {
+  position: relative;
+  width: 68px;
+  height: 68px;
+  min-width: 68px;
+  border-radius: var(--radius-sm);
+  overflow: hidden;
+  border: 1px solid rgba(168, 85, 247, 0.4);
+  background: #090414;
+}
+
+.sim-face-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.face-detection-box {
+  position: absolute;
+  top: 10px;
+  left: 14px;
+  width: 40px;
+  height: 44px;
+  border: 2px solid var(--purple-300);
+  border-radius: 4px;
+  box-shadow: 0 0 10px rgba(168, 85, 247, 0.8);
+  animation: scanPulse 1.8s infinite ease-in-out;
+}
+
+@keyframes scanPulse {
+  0%, 100% { border-color: #c084fc; box-shadow: 0 0 8px rgba(192, 132, 252, 0.6); }
+  50% { border-color: #34d399; box-shadow: 0 0 14px rgba(52, 211, 153, 0.8); }
+}
+
+.query-face-label {
+  font-size: 0.68rem;
+  color: var(--text-dim);
+  text-transform: uppercase;
+}
+
+.sim-controls-wrapper {
+  flex-grow: 1;
+}
+
 .sim-inputs {
   display: flex;
   align-items: center;
-  gap: 1rem;
-  margin-bottom: 0.95rem;
+  gap: 0.85rem;
+  margin-bottom: 0.75rem;
   flex-wrap: wrap;
 }
 
 .sim-status-text {
-  font-size: 0.78rem;
+  font-size: 0.76rem;
   color: var(--text-muted);
 }
 
@@ -2118,10 +2175,29 @@ p, .card-text, .timeline-desc, .sec-desc, .bullet-item p {
 }
 
 .resume-header-block {
-  text-align: center;
   border-bottom: 2px solid #7c3aed;
   padding-bottom: 1rem;
   margin-bottom: 1.2rem;
+}
+
+.resume-header-flex {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+}
+
+.resume-photo {
+  width: 78px;
+  height: 78px;
+  min-width: 78px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid #7c3aed;
+  box-shadow: 0 4px 12px rgba(124, 58, 237, 0.25);
+}
+
+.resume-header-info {
+  flex-grow: 1;
 }
 
 .res-name {
@@ -2136,14 +2212,13 @@ p, .card-text, .timeline-desc, .sec-desc, .bullet-item p {
   font-size: 0.88rem;
   font-weight: 600;
   color: #4b5563;
-  margin: 0.35rem 0;
+  margin: 0.25rem 0 0.35rem;
 }
 
 .res-contact-row {
   font-size: 0.78rem;
   color: #4b5563;
   display: flex;
-  justify-content: center;
   flex-wrap: wrap;
   gap: 0.45rem;
 }

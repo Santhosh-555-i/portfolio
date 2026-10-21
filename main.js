@@ -311,10 +311,10 @@ function initEventLensSimulator() {
   if (!triggerBtn || !statusEl || !scoreEl || !matchEl) return;
 
   const mockSamples = [
-    { score: 0.9842, label: 'Sarah J. Lee (99.1%)', color: '#34d399' },
-    { score: 0.9715, label: 'M. Chen (98.4%)', color: '#34d399' },
-    { score: 0.9620, label: 'L. Smith (97.8%)', color: '#34d399' },
-    { score: 0.9880, label: 'Attendee #104 (99.4%)', color: '#34d399' }
+    { score: 0.9942, label: 'Santhosh Kumar S (99.4% Match)', color: '#34d399' },
+    { score: 0.9880, label: 'Attendee #104 (98.8% Match)', color: '#34d399' },
+    { score: 0.9765, label: 'M. Chen (97.7% Match)', color: '#34d399' },
+    { score: 0.9820, label: 'Sarah J. Lee (98.2% Match)', color: '#34d399' }
   ];
 
   let sampleIdx = 0;

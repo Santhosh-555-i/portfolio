@@ -536,23 +536,32 @@
                   <span class="widget-icon">&bull;</span>
                   <span>Interactive Pipeline Demo: Cosine Similarity Matching</span>
                 </div>
-                <div class="sim-content">
-                  <div class="sim-inputs">
-                    <button id="sim-trigger-btn" class="btn btn-sm btn-primary">Run Test Selfie Vector Match</button>
-                    <span id="sim-status" class="sim-status-text font-mono">Status: Idle</span>
+                <div class="sim-content-layout">
+                  <div class="sim-query-face">
+                    <div class="sim-face-frame">
+                      <img src="assets/avatar.jpg" alt="Query Face Selfie" class="sim-face-img">
+                      <div class="face-detection-box"></div>
+                    </div>
+                    <span class="query-face-label font-mono">Input Selfie</span>
                   </div>
-                  <div class="sim-metric-display">
-                    <div class="metric-box">
-                      <span class="m-label">Vector Dim:</span>
-                      <span class="m-val font-mono">512-D</span>
+                  <div class="sim-controls-wrapper">
+                    <div class="sim-inputs">
+                      <button id="sim-trigger-btn" class="btn btn-sm btn-primary">Run Test Selfie Vector Match</button>
+                      <span id="sim-status" class="sim-status-text font-mono">Status: Ready to match</span>
                     </div>
-                    <div class="metric-box">
-                      <span class="m-label">Similarity:</span>
-                      <span id="sim-score" class="m-val font-mono text-gradient">--</span>
-                    </div>
-                    <div class="metric-box">
-                      <span class="m-label">Match:</span>
-                      <span id="sim-match" class="m-val font-mono">--</span>
+                    <div class="sim-metric-display">
+                      <div class="metric-box">
+                        <span class="m-label">Vector Dim:</span>
+                        <span class="m-val font-mono">512-D</span>
+                      </div>
+                      <div class="metric-box">
+                        <span class="m-label">Similarity:</span>
+                        <span id="sim-score" class="m-val font-mono text-gradient">--</span>
+                      </div>
+                      <div class="metric-box">
+                        <span class="m-label">Match:</span>
+                        <span id="sim-match" class="m-val font-mono">--</span>
+                      </div>
                     </div>
                   </div>
                 </div>
@@ -1053,18 +1062,23 @@
         <!-- Resume Paper Simulation -->
         <div class="resume-sheet">
           <header class="resume-header-block">
-            <h1 class="res-name">SANTHOSH KUMAR S</h1>
-            <p class="res-headline">Aspiring Software Developer &bull; Full-Stack &amp; AI/ML Projects &bull; B.E. Electronics Engineering (VLSI Design Technology)</p>
-            <div class="res-contact-row font-mono">
-              <span>+91 82483 58668</span>
-              <span>&bull;</span>
-              <span>satosh2005th@gmail.com</span>
-              <span>&bull;</span>
-              <span>Coimbatore, Tamil Nadu</span>
-              <span>&bull;</span>
-              <span>linkedin.com/in/santhosh-kumar-a76796304</span>
-              <span>&bull;</span>
-              <span>github.com/Santhosh-555-i</span>
+            <div class="resume-header-flex">
+              <img src="assets/avatar.jpg" alt="Santhosh Kumar S" class="resume-photo" width="76" height="76">
+              <div class="resume-header-info">
+                <h1 class="res-name">SANTHOSH KUMAR S</h1>
+                <p class="res-headline">Aspiring Software Developer &bull; Full-Stack &amp; AI/ML Projects &bull; B.E. Electronics Engineering (VLSI Design Technology)</p>
+                <div class="res-contact-row font-mono">
+                  <span>+91 82483 58668</span>
+                  <span>&bull;</span>
+                  <span>satosh2005th@gmail.com</span>
+                  <span>&bull;</span>
+                  <span>Coimbatore, Tamil Nadu</span>
+                  <span>&bull;</span>
+                  <span>linkedin.com/in/santhosh-kumar-a76796304</span>
+                  <span>&bull;</span>
+                  <span>github.com/Santhosh-555-i</span>
+                </div>
+              </div>
             </div>
           </header>
 
